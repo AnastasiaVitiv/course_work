@@ -1,0 +1,322 @@
+{"t": 0.13, "time": "2026-12-12T13:42:28.361", "kind": "info", "message": "Mission node started: weighted_astar w=1.5, margin 0.7 m, v_max 0.6 m/s, tolerance 0.2 m, pose from tf, results in /home/dev/uav_course_project/results", "state": "WAITING_FOR_SYSTEM"}
+{"t": 0.149, "time": "2026-12-12T13:42:28.381", "kind": "info", "message": "Waiting for: scan, map, tf", "state": "WAITING_FOR_SYSTEM"}
+{"t": 2.949, "time": "2026-12-12T13:42:31.180", "kind": "info", "message": "System ready. Home (0.00, 0.00), targets [(-5.14, 0.16), (-5.84, -2.16), (-8.2, -0.5), (-5.85, 0.6), (-5.3, 1.0)]", "state": "WAITING_FOR_SYSTEM"}
+{"t": 2.95, "time": "2026-12-12T13:42:31.182", "kind": "state", "message": "State WAITING_FOR_SYSTEM -> SETTING_GUIDED", "state": "WAITING_FOR_SYSTEM", "to_state": "SETTING_GUIDED"}
+{"t": 3.048, "time": "2026-12-12T13:42:31.279", "kind": "command", "message": "service:guided", "attempt": 1}
+{"t": 3.149, "time": "2026-12-12T13:42:31.380", "kind": "info", "message": "GUIDED mode: accepted", "state": "SETTING_GUIDED"}
+{"t": 3.15, "time": "2026-12-12T13:42:31.381", "kind": "state", "message": "State SETTING_GUIDED -> ARMING", "state": "SETTING_GUIDED", "to_state": "ARMING"}
+{"t": 3.247, "time": "2026-12-12T13:42:31.479", "kind": "command", "message": "service:arm", "attempt": 1}
+{"t": 3.349, "time": "2026-12-12T13:42:31.580", "kind": "info", "message": "Arming: accepted", "state": "ARMING"}
+{"t": 3.35, "time": "2026-12-12T13:42:31.582", "kind": "state", "message": "State ARMING -> TAKING_OFF", "state": "ARMING", "to_state": "TAKING_OFF"}
+{"t": 3.448, "time": "2026-12-12T13:42:31.679", "kind": "command", "message": "service:takeoff", "attempt": 1}
+{"t": 3.549, "time": "2026-12-12T13:42:31.780", "kind": "info", "message": "Takeoff to 1.5 m: accepted", "state": "TAKING_OFF"}
+{"t": 3.55, "time": "2026-12-12T13:42:31.782", "kind": "state", "message": "State TAKING_OFF -> WAITING_TAKEOFF", "state": "TAKING_OFF", "to_state": "WAITING_TAKEOFF"}
+{"t": 13.651, "time": "2026-12-12T13:42:41.882", "kind": "info", "message": "Target altitude reached (1.29 m)", "state": "WAITING_TAKEOFF"}
+{"t": 13.653, "time": "2026-12-12T13:42:41.884", "kind": "state", "message": "State WAITING_TAKEOFF -> PLANNING", "state": "WAITING_TAKEOFF", "to_state": "PLANNING"}
+{"t": 13.748, "time": "2026-12-12T13:42:41.979", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.10951369464395509}
+{"t": 14.025, "time": "2026-12-12T13:42:42.256", "kind": "plan", "message": "Planned path to WP#1: 6 pts, 6082 expanded, 274.7 ms", "state": "PLANNING", "waypoint": 1, "cause": null, "start": [0.0004524702786203935, 0.0010122565968337387], "goal": [-5.139999999695382, 0.16], "path": [[0.029520013798428835, 0.019904948670430578], [1.7295200391304029, 3.5199050008244948], [1.7295200391304029, 4.41990501423554], [1.3295200331699384, 4.719905018705888], [-1.1704800040829646, 4.719905018705888], [-5.139999999695382, 0.16]], "length_m": 13.837, "expanded_cells": 6082, "search_ms": 248.4, "planning_ms": 274.74, "cardinal_steps": 59, "diagonal_steps": 60, "turns": 4, "goal_snapped": false}
+{"t": 14.026, "time": "2026-12-12T13:42:42.258", "kind": "state", "message": "State PLANNING -> FOLLOWING_PATH", "state": "PLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 14.756, "time": "2026-12-12T13:42:42.988", "kind": "command", "message": "cmd_vel", "vx": 0.26353188532381133, "vy": -0.5390277779648072, "vz": -0.17133721228715776}
+{"t": 15.848, "time": "2026-12-12T13:42:44.080", "kind": "command", "message": "cmd_vel", "vx": 0.2644629492294849, "vy": -0.5385715815793132, "vz": -0.15445406045796395}
+{"t": 16.848, "time": "2026-12-12T13:42:45.080", "kind": "command", "message": "cmd_vel", "vx": 0.2630444915312534, "vy": -0.5392657929769552, "vz": -0.062207065025830136}
+{"t": 17.023, "time": "2026-12-12T13:42:45.255", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 17.026, "time": "2026-12-12T13:42:45.257", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.26 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 17.027, "time": "2026-12-12T13:42:45.259", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 18.048, "time": "2026-12-12T13:42:46.279", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": -0.03298734331875721}
+{"t": 18.049, "time": "2026-12-12T13:42:46.281", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 18.399, "time": "2026-12-12T13:42:46.631", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 6 pts, 5408 expanded, 249.9 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [0.509763313501216, 1.02916012020501], "goal": [-5.139999999695382, 0.16], "path": [[0.5106806357856115, 0.9895095287527873], [1.810680655157121, 3.4895095660056903], [1.810680655157121, 4.4895095809068515], [1.4106806491966566, 4.7895095853772], [-1.2893193910364786, 4.7895095853772], [-5.139999999695382, 0.16]], "length_m": 13.039, "expanded_cells": 5408, "search_ms": 222.74, "planning_ms": 249.87, "cardinal_steps": 57, "diagonal_steps": 55, "turns": 4, "goal_snapped": false}
+{"t": 18.402, "time": "2026-12-12T13:42:46.634", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 18.404, "time": "2026-12-12T13:42:46.636", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 19.056, "time": "2026-12-12T13:42:47.288", "kind": "command", "message": "cmd_vel", "vx": 0.2797524787079476, "vy": -0.5307904960120888, "vz": -0.025104924159420252}
+{"t": 20.148, "time": "2026-12-12T13:42:48.379", "kind": "command", "message": "cmd_vel", "vx": 0.27828329716231803, "vy": -0.531562232029768, "vz": 0.00848946737881171}
+{"t": 21.025, "time": "2026-12-12T13:42:49.257", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 21.029, "time": "2026-12-12T13:42:49.260", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.71 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 21.031, "time": "2026-12-12T13:42:49.262", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 22.048, "time": "2026-12-12T13:42:50.279", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.005474518118146321}
+{"t": 22.05, "time": "2026-12-12T13:42:50.281", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 22.428, "time": "2026-12-12T13:42:50.659", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 6 pts, 5370 expanded, 278.3 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [0.99305971301469, 1.958528483921137], "goal": [-5.139999999695382, 0.16], "path": [[1.0106806432361921, 1.9895095436539485], [1.810680655157121, 3.4895095660056903], [1.810680655157121, 4.4895095809068515], [1.4106806491966566, 4.7895095853772], [-1.2893193910364786, 4.7895095853772], [-5.139999999695382, 0.16]], "length_m": 11.922, "expanded_cells": 5370, "search_ms": 248.03, "planning_ms": 278.34, "cardinal_steps": 52, "diagonal_steps": 50, "turns": 4, "goal_snapped": false}
+{"t": 22.43, "time": "2026-12-12T13:42:50.661", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 22.431, "time": "2026-12-12T13:42:50.663", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 23.048, "time": "2026-12-12T13:42:51.280", "kind": "command", "message": "cmd_vel", "vx": 0.2789912372624378, "vy": -0.5311910104009424, "vz": -0.0005952297328741807}
+{"t": 24.148, "time": "2026-12-12T13:42:52.380", "kind": "command", "message": "cmd_vel", "vx": 0.27833689178377774, "vy": -0.5315341707474183, "vz": 0.021024933247931088}
+{"t": 25.025, "time": "2026-12-12T13:42:53.256", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 25.027, "time": "2026-12-12T13:42:53.258", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.41 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 25.029, "time": "2026-12-12T13:42:53.260", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 26.048, "time": "2026-12-12T13:42:54.279", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.01020219152925943}
+{"t": 26.051, "time": "2026-12-12T13:42:54.282", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 26.444, "time": "2026-12-12T13:42:54.675", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 6 pts, 5714 expanded, 292.5 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [1.4646793300216618, 2.8487691513359175], "goal": [-5.139999999695382, 0.16], "path": [[1.5106806506867727, 2.88740694791827], [1.810680655157121, 3.4874069568589667], [1.810680655157121, 4.5874069732502445], [1.4106806491966566, 4.887406977720593], [-1.3893193925265948, 4.787406976230477], [-5.139999999695382, 0.16]], "length_m": 11.029, "expanded_cells": 5714, "search_ms": 265.81, "planning_ms": 292.52, "cardinal_steps": 48, "diagonal_steps": 47, "turns": 4, "goal_snapped": false}
+{"t": 26.446, "time": "2026-12-12T13:42:54.678", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 26.449, "time": "2026-12-12T13:42:54.680", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 27.048, "time": "2026-12-12T13:42:55.279", "kind": "command", "message": "cmd_vel", "vx": 0.28502669256885405, "vy": -0.527977068179348, "vz": 0.0027338443150661364}
+{"t": 28.048, "time": "2026-12-12T13:42:56.280", "kind": "command", "message": "cmd_vel", "vx": 0.27489107230804094, "vy": -0.5333243838090805, "vz": 0.02077753102709732}
+{"t": 29.027, "time": "2026-12-12T13:42:57.259", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 29.03, "time": "2026-12-12T13:42:57.261", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 0.91 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 29.032, "time": "2026-12-12T13:42:57.263", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 30.048, "time": "2026-12-12T13:42:58.280", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.007906588462318355}
+{"t": 30.05, "time": "2026-12-12T13:42:58.282", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 30.432, "time": "2026-12-12T13:42:58.664", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 6 pts, 5858 expanded, 282.6 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [1.8513205760165172, 3.6437125646069677], "goal": [-5.139999999695382, 0.16], "path": [[1.8507223688899472, 3.6704178808559957], [1.8507223688899472, 4.670417895757157], [1.4507223629294828, 4.970417900227505], [-0.4492776653827235, 4.870417898737389], [-1.3492776787937686, 4.770417897247273], [-5.139999999695382, 0.16]], "length_m": 10.277, "expanded_cells": 5858, "search_ms": 260.66, "planning_ms": 282.59, "cardinal_steps": 43, "diagonal_steps": 45, "turns": 3, "goal_snapped": false}
+{"t": 30.434, "time": "2026-12-12T13:42:58.665", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 30.435, "time": "2026-12-12T13:42:58.667", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 31.051, "time": "2026-12-12T13:42:59.282", "kind": "command", "message": "cmd_vel", "vx": 0.002933046506728818, "vy": -0.5999928309889955, "vz": 0.003657710576912443}
+{"t": 31.965, "time": "2026-12-12T13:43:00.197", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 31.968, "time": "2026-12-12T13:43:00.199", "kind": "warning", "message": "Obstacle on path (lidar_stop, LiDAR min 0.83 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 31.969, "time": "2026-12-12T13:43:00.201", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 33.048, "time": "2026-12-12T13:43:01.280", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.01868411074242111}
+{"t": 33.05, "time": "2026-12-12T13:43:01.282", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 33.54, "time": "2026-12-12T13:43:01.772", "kind": "replan", "message": "Re-planned (lidar_stop) path to WP#1: 5 pts, 8472 expanded, 391.0 ms", "state": "REPLANNING", "waypoint": 1, "cause": "lidar_stop", "start": [1.8415799999362772, 4.209883552443844], "goal": [-5.139999999695382, 0.16], "path": [[1.8909495643594347, 4.259251135005355], [1.8909495643594347, 4.65925114096582], [-0.3090504684231199, 7.8592511886495355], [-1.4090504848143972, 7.8592511886495355], [-5.139999999695382, 0.16]], "length_m": 13.939, "expanded_cells": 8472, "search_ms": 368.06, "planning_ms": 391.04, "cardinal_steps": 61, "diagonal_steps": 63, "turns": 3, "goal_snapped": false}
+{"t": 33.542, "time": "2026-12-12T13:43:01.774", "kind": "info", "message": "New path after lidar_stop, resuming mission", "state": "REPLANNING"}
+{"t": 33.544, "time": "2026-12-12T13:43:01.775", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 34.148, "time": "2026-12-12T13:43:02.380", "kind": "command", "message": "cmd_vel", "vx": 0.032971628392835656, "vy": -0.49519927171055766, "vz": 0.0064117103925925185}
+{"t": 35.248, "time": "2026-12-12T13:43:03.479", "kind": "command", "message": "cmd_vel", "vx": 0.0181975634963611, "vy": -0.2819261962510657, "vz": 0.014532499763086015}
+{"t": 36.248, "time": "2026-12-12T13:43:04.479", "kind": "command", "message": "cmd_vel", "vx": -0.3420357230492978, "vy": -0.4929620311526477, "vz": 0.0125144752129021}
+{"t": 36.528, "time": "2026-12-12T13:43:04.759", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 36.53, "time": "2026-12-12T13:43:04.761", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.07 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 36.532, "time": "2026-12-12T13:43:04.764", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 37.548, "time": "2026-12-12T13:43:05.780", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.009363061909125748}
+{"t": 37.551, "time": "2026-12-12T13:43:05.782", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 38.022, "time": "2026-12-12T13:43:06.253", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 5 pts, 8016 expanded, 372.2 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [1.6658021166007821, 5.052113716716464], "goal": [-5.139999999695382, 0.16], "path": [[1.706817540675921, 5.059251146926284], [-0.29318248912640144, 7.8592511886495355], [-1.2931825040275626, 7.8592511886495355], [-1.593182508497911, 7.459251182689071], [-5.139999999695382, 0.16]], "length_m": 13.056, "expanded_cells": 8016, "search_ms": 344.45, "planning_ms": 372.23, "cardinal_steps": 57, "diagonal_steps": 58, "turns": 3, "goal_snapped": false}
+{"t": 38.023, "time": "2026-12-12T13:43:06.255", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 38.025, "time": "2026-12-12T13:43:06.256", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 38.648, "time": "2026-12-12T13:43:06.880", "kind": "command", "message": "cmd_vel", "vx": -0.3420885878820264, "vy": -0.4929253473304869, "vz": 0.00176553225266467}
+{"t": 39.649, "time": "2026-12-12T13:43:07.881", "kind": "command", "message": "cmd_vel", "vx": -0.34302550655912917, "vy": -0.49227380780400326, "vz": 0.019265240904514338}
+{"t": 40.532, "time": "2026-12-12T13:43:08.764", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 40.535, "time": "2026-12-12T13:43:08.766", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.45 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 40.536, "time": "2026-12-12T13:43:08.768", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 41.548, "time": "2026-12-12T13:43:09.780", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.010070897264138345}
+{"t": 41.552, "time": "2026-12-12T13:43:09.783", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 42.013, "time": "2026-12-12T13:43:10.244", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 5 pts, 7765 expanded, 362.7 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [1.1043768171299106, 5.86813293320974], "goal": [-5.139999999695382, 0.16], "path": [[1.1435457814536587, 5.859251158847213], [-0.3564542408980831, 7.8592511886495355], [-1.3564542557992443, 7.8592511886495355], [-1.6564542602695926, 7.459251182689071], [-5.139999999695382, 0.16]], "length_m": 12.088, "expanded_cells": 7765, "search_ms": 333.05, "planning_ms": 362.73, "cardinal_steps": 54, "diagonal_steps": 53, "turns": 3, "goal_snapped": false}
+{"t": 42.014, "time": "2026-12-12T13:43:10.246", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 42.016, "time": "2026-12-12T13:43:10.247", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 42.649, "time": "2026-12-12T13:43:10.881", "kind": "command", "message": "cmd_vel", "vx": -0.3506595921070477, "vy": -0.48686533093178747, "vz": 0.003257685826543089}
+{"t": 43.748, "time": "2026-12-12T13:43:11.979", "kind": "command", "message": "cmd_vel", "vx": -0.35038510193233097, "vy": -0.48706291210055197, "vz": 0.024103620543290207}
+{"t": 44.531, "time": "2026-12-12T13:43:12.763", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 44.533, "time": "2026-12-12T13:43:12.764", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.40 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 44.535, "time": "2026-12-12T13:43:12.767", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 45.549, "time": "2026-12-12T13:43:13.781", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.01253327948590588}
+{"t": 45.551, "time": "2026-12-12T13:43:13.783", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 46.011, "time": "2026-12-12T13:43:14.242", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 5 pts, 7525 expanded, 361.6 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [0.5207744630246415, 6.65750189254187], "goal": [-5.139999999695382, 0.16], "path": [[0.543545772512962, 6.659251170768142], [-0.3564542408980831, 7.8592511886495355], [-1.3564542557992443, 7.8592511886495355], [-1.6564542602695926, 7.459251182689071], [-5.139999999695382, 0.16]], "length_m": 11.088, "expanded_cells": 7525, "search_ms": 334.81, "planning_ms": 361.6, "cardinal_steps": 52, "diagonal_steps": 47, "turns": 3, "goal_snapped": false}
+{"t": 46.013, "time": "2026-12-12T13:43:14.244", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 46.015, "time": "2026-12-12T13:43:14.247", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 46.648, "time": "2026-12-12T13:43:14.879", "kind": "command", "message": "cmd_vel", "vx": -0.356149557414111, "vy": -0.48286384494361645, "vz": 0.0029909348388406087}
+{"t": 47.65, "time": "2026-12-12T13:43:15.881", "kind": "command", "message": "cmd_vel", "vx": -0.35066672956723305, "vy": -0.4868601901723133, "vz": 0.02130164381554707}
+{"t": 48.529, "time": "2026-12-12T13:43:16.761", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 48.532, "time": "2026-12-12T13:43:16.763", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.06 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 48.534, "time": "2026-12-12T13:43:16.765", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 49.548, "time": "2026-12-12T13:43:17.779", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.01200334424613807}
+{"t": 49.551, "time": "2026-12-12T13:43:17.782", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 49.952, "time": "2026-12-12T13:43:18.184", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 5 pts, 6599 expanded, 302.7 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [-0.05148300011011511, 7.460476804361622], "goal": [-5.139999999695382, 0.16], "path": [[-0.035036963142312416, 7.459251182689071], [-0.4350369691027769, 7.8592511886495355], [-1.6350369869841703, 7.8592511886495355], [-2.93503700635568, 6.059251161827445], [-5.139999999695382, 0.16]], "length_m": 10.284, "expanded_cells": 6599, "search_ms": 280.81, "planning_ms": 302.72, "cardinal_steps": 66, "diagonal_steps": 33, "turns": 3, "goal_snapped": false}
+{"t": 49.954, "time": "2026-12-12T13:43:18.185", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 49.955, "time": "2026-12-12T13:43:18.187", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 50.548, "time": "2026-12-12T13:43:18.779", "kind": "command", "message": "cmd_vel", "vx": -0.4207889310195452, "vy": -0.4277109719558622, "vz": 0.003110882475322896}
+{"t": 51.549, "time": "2026-12-12T13:43:19.781", "kind": "command", "message": "cmd_vel", "vx": -0.27207734602642347, "vy": -0.28834649863243916, "vz": 0.02036621087878654}
+{"t": 52.656, "time": "2026-12-12T13:43:20.888", "kind": "command", "message": "cmd_vel", "vx": -0.5997958834293131, "vy": 0.015649224301854336, "vz": 0.016840321237419787}
+{"t": 53.749, "time": "2026-12-12T13:43:21.981", "kind": "command", "message": "cmd_vel", "vx": -0.5982870319303626, "vy": 0.04530593144343519, "vz": 0.0158096787079538}
+{"t": 54.848, "time": "2026-12-12T13:43:23.080", "kind": "command", "message": "cmd_vel", "vx": -0.429736953606096, "vy": 0.011596470262447933, "vz": 0.010776821801500703}
+{"t": 55.029, "time": "2026-12-12T13:43:23.261", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 55.031, "time": "2026-12-12T13:43:23.263", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 0.89 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 55.033, "time": "2026-12-12T13:43:23.264", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 56.048, "time": "2026-12-12T13:43:24.280", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.0022709918711464995}
+{"t": 56.051, "time": "2026-12-12T13:43:24.283", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 56.262, "time": "2026-12-12T13:43:24.493", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 3 pts, 1988 expanded, 111.1 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [-1.5988651543290082, 7.853989243073335], "goal": [-5.139999999695382, 0.16], "path": [[-1.5951065515862055, 7.8592511886495355], [-4.995106602250154, 4.159251133515239], [-5.139999999695382, 0.16]], "length_m": 9.027, "expanded_cells": 1988, "search_ms": 84.03, "planning_ms": 111.12, "cardinal_steps": 42, "diagonal_steps": 36, "turns": 1, "goal_snapped": false}
+{"t": 56.264, "time": "2026-12-12T13:43:24.495", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 56.265, "time": "2026-12-12T13:43:24.497", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 57.148, "time": "2026-12-12T13:43:25.380", "kind": "command", "message": "cmd_vel", "vx": -0.40053765795730434, "vy": 0.44673211722247763, "vz": 0.003490450305221593}
+{"t": 58.148, "time": "2026-12-12T13:43:26.380", "kind": "command", "message": "cmd_vel", "vx": -0.4051531482118634, "vy": 0.4425504790348958, "vz": 0.025694668973329907}
+{"t": 59.031, "time": "2026-12-12T13:43:27.262", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 59.033, "time": "2026-12-12T13:43:27.265", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.07 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 59.036, "time": "2026-12-12T13:43:27.267", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 60.048, "time": "2026-12-12T13:43:28.279", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.007991288851004086}
+{"t": 60.049, "time": "2026-12-12T13:43:28.281", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 60.208, "time": "2026-12-12T13:43:28.440", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 3 pts, 717 expanded, 58.7 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [-2.3602149027267836, 7.062631759214363], "goal": [-5.139999999695382, 0.16], "path": [[-2.3951065635071345, 7.100268169365131], [-5.09510660374027, 4.200268126151763], [-5.139999999695382, 0.16]], "length_m": 8.003, "expanded_cells": 717, "search_ms": 34.25, "planning_ms": 58.68, "cardinal_steps": 22, "diagonal_steps": 47, "turns": 1, "goal_snapped": false}
+{"t": 60.212, "time": "2026-12-12T13:43:28.443", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 60.213, "time": "2026-12-12T13:43:28.445", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 61.048, "time": "2026-12-12T13:43:29.279", "kind": "command", "message": "cmd_vel", "vx": -0.40993418434688417, "vy": 0.43812551227228796, "vz": 0.0012214696832248961}
+{"t": 62.148, "time": "2026-12-12T13:43:30.380", "kind": "command", "message": "cmd_vel", "vx": -0.41198629125697833, "vy": 0.4361963959231211, "vz": 0.023509549256874252}
+{"t": 63.031, "time": "2026-12-12T13:43:31.263", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 63.034, "time": "2026-12-12T13:43:31.266", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.15 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 63.036, "time": "2026-12-12T13:43:31.267", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 64.048, "time": "2026-12-12T13:43:32.280", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.008291127375275842}
+{"t": 64.05, "time": "2026-12-12T13:43:32.282", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 64.182, "time": "2026-12-12T13:43:32.414", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 3 pts, 494 expanded, 33.0 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [-3.1028038228393613, 6.275146930174961], "goal": [-5.139999999695382, 0.16], "path": [[-3.0679257254379717, 6.32077682496871], [-5.16792575673041, 4.120776792186155], [-5.139999999695382, 0.16]], "length_m": 7.002, "expanded_cells": 494, "search_ms": 19.99, "planning_ms": 33.0, "cardinal_steps": 25, "diagonal_steps": 37, "turns": 1, "goal_snapped": false}
+{"t": 64.185, "time": "2026-12-12T13:43:32.416", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 64.188, "time": "2026-12-12T13:43:32.420", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 65.151, "time": "2026-12-12T13:43:33.383", "kind": "command", "message": "cmd_vel", "vx": -0.4135834632771307, "vy": 0.43468231952046804, "vz": 0.0030089356010892135}
+{"t": 66.154, "time": "2026-12-12T13:43:34.386", "kind": "command", "message": "cmd_vel", "vx": -0.4142922954994553, "vy": 0.43400679014249527, "vz": 0.024225922304966476}
+{"t": 67.038, "time": "2026-12-12T13:43:35.269", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 67.04, "time": "2026-12-12T13:43:35.272", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.30 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 67.042, "time": "2026-12-12T13:43:35.274", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 68.048, "time": "2026-12-12T13:43:36.279", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.008219636678833986}
+{"t": 68.049, "time": "2026-12-12T13:43:36.281", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 68.178, "time": "2026-12-12T13:43:36.409", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 3 pts, 257 expanded, 28.7 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [-3.857365161264041, 5.478394980836304], "goal": [-5.139999999695382, 0.16], "path": [[-3.8679257373589007, 5.451325763741966], [-5.16792575673041, 4.151325744370457], [-5.139999999695382, 0.16]], "length_m": 5.83, "expanded_cells": 257, "search_ms": 13.54, "planning_ms": 28.66, "cardinal_steps": 34, "diagonal_steps": 21, "turns": 1, "goal_snapped": false}
+{"t": 68.18, "time": "2026-12-12T13:43:36.411", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 68.181, "time": "2026-12-12T13:43:36.412", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 69.148, "time": "2026-12-12T13:43:37.379", "kind": "command", "message": "cmd_vel", "vx": -0.4177180278858083, "vy": 0.4307106327677447, "vz": 0.0021973894222270473}
+{"t": 70.148, "time": "2026-12-12T13:43:38.380", "kind": "command", "message": "cmd_vel", "vx": -0.41748225967310043, "vy": 0.4309391637554446, "vz": 0.022366517507502872}
+{"t": 71.248, "time": "2026-12-12T13:43:39.479", "kind": "command", "message": "cmd_vel", "vx": -0.41934954541084873, "vy": 0.42912231212524293, "vz": 0.017755735527489592}
+{"t": 71.566, "time": "2026-12-12T13:43:39.797", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 71.569, "time": "2026-12-12T13:43:39.800", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 0.91 m): holding and replanning to WP#1", "state": "FOLLOWING_PATH"}
+{"t": 71.572, "time": "2026-12-12T13:43:39.804", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 72.649, "time": "2026-12-12T13:43:40.880", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.004656496530075671}
+{"t": 72.651, "time": "2026-12-12T13:43:40.883", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 72.771, "time": "2026-12-12T13:43:41.002", "kind": "replan", "message": "Re-planned (map_block) path to WP#1: 2 pts, 101 expanded, 16.5 ms", "state": "REPLANNING", "waypoint": 1, "cause": "map_block", "start": [-4.772390997035435, 4.549888704817412], "goal": [-5.139999999695382, 0.16], "path": [[-4.867925752260062, 4.401445502062687], [-5.139999999695382, 0.16]], "length_m": 4.25, "expanded_cells": 101, "search_ms": 5.31, "planning_ms": 16.48, "cardinal_steps": 35, "diagonal_steps": 8, "turns": 0, "goal_snapped": false}
+{"t": 72.776, "time": "2026-12-12T13:43:41.008", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 72.781, "time": "2026-12-12T13:43:41.012", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 73.748, "time": "2026-12-12T13:43:41.979", "kind": "command", "message": "cmd_vel", "vx": -0.046434907052254455, "vy": 0.5982004675750834, "vz": 0.0038635286188688058}
+{"t": 74.749, "time": "2026-12-12T13:43:42.980", "kind": "command", "message": "cmd_vel", "vx": -0.06368993245156751, "vy": 0.5938759801570975, "vz": 0.023457998218246703}
+{"t": 75.848, "time": "2026-12-12T13:43:44.080", "kind": "command", "message": "cmd_vel", "vx": -0.04679163401266957, "vy": 0.598172669875868, "vz": 0.017150908164512303}
+{"t": 76.849, "time": "2026-12-12T13:43:45.080", "kind": "command", "message": "cmd_vel", "vx": -0.04239047633357555, "vy": 0.5985006662621292, "vz": 0.004680381862232608}
+{"t": 77.948, "time": "2026-12-12T13:43:46.179", "kind": "command", "message": "cmd_vel", "vx": -0.03827969717666522, "vy": 0.5987776421878682, "vz": -0.0002599386764375211}
+{"t": 79.048, "time": "2026-12-12T13:43:47.279", "kind": "command", "message": "cmd_vel", "vx": -0.03900674012700345, "vy": 0.5987307192926252, "vz": 0.0012050126736308899}
+{"t": 80.048, "time": "2026-12-12T13:43:48.279", "kind": "command", "message": "cmd_vel", "vx": -0.04062167987263394, "vy": 0.598623319896849, "vz": 0.00019577785394222504}
+{"t": 81.048, "time": "2026-12-12T13:43:49.279", "kind": "command", "message": "cmd_vel", "vx": -0.044393806898873796, "vy": 0.5983554043451311, "vz": 0.0005191707636091891}
+{"t": 82.148, "time": "2026-12-12T13:43:50.379", "kind": "command", "message": "cmd_vel", "vx": -0.041433318834604396, "vy": 0.5985676904831649, "vz": 0.00044578307013463106}
+{"t": 83.149, "time": "2026-12-12T13:43:51.381", "kind": "command", "message": "cmd_vel", "vx": -0.03931356283430334, "vy": 0.5987106511306386, "vz": 4.376187242289831e-05}
+{"t": 84.249, "time": "2026-12-12T13:43:52.480", "kind": "command", "message": "cmd_vel", "vx": -0.01952578220589474, "vy": 0.3357605942788933, "vz": -8.373064001272469e-05}
+{"t": 84.548, "time": "2026-12-12T13:43:52.780", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 84.55, "time": "2026-12-12T13:43:52.782", "kind": "waypoint", "message": "Reached WP#1 (-5.14, 0.16), error=0.160 m", "state": "FOLLOWING_PATH", "waypoint": 1, "target": [-5.139999999695382, 0.16], "actual": [-5.129774219947301, 0.31922647416297245], "error_m": 0.1596, "within_tolerance": true}
+{"t": 84.553, "time": "2026-12-12T13:43:52.785", "kind": "state", "message": "State FOLLOWING_PATH -> PLANNING", "state": "FOLLOWING_PATH", "to_state": "PLANNING"}
+{"t": 84.714, "time": "2026-12-12T13:43:52.946", "kind": "plan", "message": "Planned path to WP#2: 2 pts, 25 expanded, 51.0 ms", "state": "PLANNING", "waypoint": 2, "cause": null, "start": [-5.131802669914362, 0.28970499414958406], "goal": [-5.839999999695382, -2.16], "path": [[-5.16792575673041, 0.25469240318543385], [-5.839999999695382, -2.16]], "length_m": 2.506, "expanded_cells": 25, "search_ms": 8.09, "planning_ms": 50.95, "cardinal_steps": 17, "diagonal_steps": 7, "turns": 0, "goal_snapped": false}
+{"t": 84.718, "time": "2026-12-12T13:43:52.950", "kind": "state", "message": "State PLANNING -> FOLLOWING_PATH", "state": "PLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 85.648, "time": "2026-12-12T13:43:53.880", "kind": "command", "message": "cmd_vel", "vx": -0.1701654148217601, "vy": 0.5753639992200922, "vz": -0.006593453339116451}
+{"t": 86.751, "time": "2026-12-12T13:43:54.982", "kind": "command", "message": "cmd_vel", "vx": -0.16997547918573774, "vy": 0.575420139094539, "vz": 0.008340303171829965}
+{"t": 87.848, "time": "2026-12-12T13:43:56.080", "kind": "command", "message": "cmd_vel", "vx": -0.1711655585901303, "vy": 0.5750672582859578, "vz": 0.00681157266164032}
+{"t": 88.855, "time": "2026-12-12T13:43:57.086", "kind": "command", "message": "cmd_vel", "vx": -0.17431794314663776, "vy": 0.5741195473915911, "vz": 0.002439994274640789}
+{"t": 89.948, "time": "2026-12-12T13:43:58.179", "kind": "command", "message": "cmd_vel", "vx": -0.17980299327709204, "vy": 0.5724254393443725, "vz": -0.0005406672818118353}
+{"t": 90.949, "time": "2026-12-12T13:43:59.181", "kind": "command", "message": "cmd_vel", "vx": -0.1045712916753151, "vy": 0.32929376509432795, "vz": 0.0006921857375852269}
+{"t": 91.249, "time": "2026-12-12T13:43:59.481", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 91.251, "time": "2026-12-12T13:43:59.482", "kind": "waypoint", "message": "Reached WP#2 (-5.84, -2.16), error=0.187 m", "state": "FOLLOWING_PATH", "waypoint": 2, "target": [-5.839999999695382, -2.16], "actual": [-5.785309394589161, -1.9809459956009727], "error_m": 0.1872, "within_tolerance": true}
+{"t": 91.255, "time": "2026-12-12T13:43:59.486", "kind": "state", "message": "State FOLLOWING_PATH -> PLANNING", "state": "FOLLOWING_PATH", "to_state": "PLANNING"}
+{"t": 91.714, "time": "2026-12-12T13:43:59.945", "kind": "plan", "message": "Planned path to WP#3: 6 pts, 8005 expanded, 364.2 ms", "state": "PLANNING", "waypoint": 3, "cause": null, "start": [-5.794790434060934, -2.0096693499461145], "goal": [-8.199999999695383, -0.5], "path": [[-5.767925765671107, -2.058345922400246], [-6.067925770141455, 7.541654220650901], [-6.46792577610192, 7.84165422512125], [-7.367925789512965, 7.84165422512125], [-7.967925798453662, 7.041654213200321], [-8.199999999695383, -0.5]], "length_m": 19.55, "expanded_cells": 8005, "search_ms": 327.51, "planning_ms": 364.23, "cardinal_steps": 180, "diagonal_steps": 13, "turns": 4, "goal_snapped": false}
+{"t": 91.715, "time": "2026-12-12T13:43:59.947", "kind": "state", "message": "State PLANNING -> FOLLOWING_PATH", "state": "PLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 92.348, "time": "2026-12-12T13:44:00.579", "kind": "command", "message": "cmd_vel", "vx": -0.017526383449477784, "vy": -0.5997439669418791, "vz": 0.005377342717319067}
+{"t": 93.348, "time": "2026-12-12T13:44:01.580", "kind": "command", "message": "cmd_vel", "vx": -0.01706049140138675, "vy": -0.599757400648915, "vz": 0.03560470954457511}
+{"t": 94.349, "time": "2026-12-12T13:44:02.581", "kind": "command", "message": "cmd_vel", "vx": -0.016918245992941797, "vy": -0.5997614300307433, "vz": 0.027178220063215443}
+{"t": 95.448, "time": "2026-12-12T13:44:03.680", "kind": "command", "message": "cmd_vel", "vx": -0.01871548623928616, "vy": -0.5997080377774063, "vz": 0.005915997112258431}
+{"t": 96.554, "time": "2026-12-12T13:44:04.785", "kind": "command", "message": "cmd_vel", "vx": -0.0157830205248708, "vy": -0.5997923776300524, "vz": 0.002061945155684164}
+{"t": 97.559, "time": "2026-12-12T13:44:05.791", "kind": "command", "message": "cmd_vel", "vx": -0.015555925208766237, "vy": -0.5997983104268461, "vz": 0.0033987161619139176}
+{"t": 98.648, "time": "2026-12-12T13:44:06.880", "kind": "command", "message": "cmd_vel", "vx": -0.015603976055500129, "vy": -0.5997970622896208, "vz": 0.0032843408861813472}
+{"t": 99.748, "time": "2026-12-12T13:44:07.979", "kind": "command", "message": "cmd_vel", "vx": -0.015487348307512631, "vy": -0.5998000850636833, "vz": 0.0013033499527496774}
+{"t": 100.748, "time": "2026-12-12T13:44:08.980", "kind": "command", "message": "cmd_vel", "vx": -0.013134843775640066, "vy": -0.5998562126701611, "vz": -6.973157810286068e-06}
+{"t": 101.749, "time": "2026-12-12T13:44:09.980", "kind": "command", "message": "cmd_vel", "vx": -0.013264939076557158, "vy": -0.5998533499042038, "vz": -0.0005074482893871135}
+{"t": 102.848, "time": "2026-12-12T13:44:11.079", "kind": "command", "message": "cmd_vel", "vx": -0.016142137176883082, "vy": -0.5997828202002476, "vz": 0.0008610977493443529}
+{"t": 103.848, "time": "2026-12-12T13:44:12.079", "kind": "command", "message": "cmd_vel", "vx": -0.01602965569211964, "vy": -0.5997858368937967, "vz": -0.0005009143470548594}
+{"t": 104.848, "time": "2026-12-12T13:44:13.080", "kind": "command", "message": "cmd_vel", "vx": -0.0156472636997393, "vy": -0.5997959345800126, "vz": 0.0007317203761425973}
+{"t": 105.848, "time": "2026-12-12T13:44:14.080", "kind": "command", "message": "cmd_vel", "vx": -0.012944955259275769, "vy": -0.599860340523805, "vz": -0.00017557717136664765}
+{"t": 106.948, "time": "2026-12-12T13:44:15.180", "kind": "command", "message": "cmd_vel", "vx": -0.016083174829564017, "vy": -0.5997844041715337, "vz": 0.0009809714328749663}
+{"t": 107.957, "time": "2026-12-12T13:44:16.188", "kind": "command", "message": "cmd_vel", "vx": -0.017025978375512233, "vy": -0.5997583814006741, "vz": 0.000332771637024365}
+{"t": 109.048, "time": "2026-12-12T13:44:17.280", "kind": "command", "message": "cmd_vel", "vx": -0.016630409711620907, "vy": -0.5997694802779011, "vz": -0.0005582564732470985}
+{"t": 110.148, "time": "2026-12-12T13:44:18.379", "kind": "command", "message": "cmd_vel", "vx": -0.01511248198073526, "vy": -0.5998096472118316, "vz": -9.331237251863911e-05}
+{"t": 111.148, "time": "2026-12-12T13:44:19.380", "kind": "command", "message": "cmd_vel", "vx": -0.015203210963450349, "vy": -0.5998073543867237, "vz": 0.00018794790160043818}
+{"t": 112.247, "time": "2026-12-12T13:44:20.479", "kind": "command", "message": "cmd_vel", "vx": -0.016840330169521998, "vy": -0.5997636228380157, "vz": 0.0004921402294952416}
+{"t": 113.248, "time": "2026-12-12T13:44:21.479", "kind": "command", "message": "cmd_vel", "vx": -0.01685365784486989, "vy": -0.5997632484716349, "vz": 7.584320521036858e-05}
+{"t": 114.248, "time": "2026-12-12T13:44:22.480", "kind": "command", "message": "cmd_vel", "vx": -0.014626177172253799, "vy": -0.5998217026261435, "vz": -0.0003812897580800723}
+{"t": 114.543, "time": "2026-12-12T13:44:22.775", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 114.546, "time": "2026-12-12T13:44:22.777", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 0.83 m): holding and replanning to WP#3", "state": "FOLLOWING_PATH"}
+{"t": 114.548, "time": "2026-12-12T13:44:22.779", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 115.548, "time": "2026-12-12T13:44:23.779", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.0005522376391422058}
+{"t": 115.55, "time": "2026-12-12T13:44:23.782", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 115.973, "time": "2026-12-12T13:44:24.205", "kind": "replan", "message": "Re-planned (map_block) path to WP#3: 6 pts, 6401 expanded, 323.9 ms", "state": "REPLANNING", "waypoint": 3, "cause": "map_block", "start": [-6.051850388710061, 6.752458954989275], "goal": [-8.199999999695383, -0.5], "path": [[-5.968146984407637, 6.6360572887838885], [-5.968146984407637, 7.436057300704817], [-6.468146991858218, 7.836057306665282], [-7.368147005269263, 7.836057306665282], [-7.9681470142099595, 7.036057294744353], [-8.199999999695383, -0.5]], "length_m": 10.88, "expanded_cells": 6401, "search_ms": 292.17, "planning_ms": 323.92, "cardinal_steps": 95, "diagonal_steps": 11, "turns": 4, "goal_snapped": false}
+{"t": 115.975, "time": "2026-12-12T13:44:24.206", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 115.976, "time": "2026-12-12T13:44:24.208", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 116.549, "time": "2026-12-12T13:44:24.780", "kind": "command", "message": "cmd_vel", "vx": 0.05577961479107516, "vy": -0.5974015689414945, "vz": -0.002025526444747783}
+{"t": 117.648, "time": "2026-12-12T13:44:25.879", "kind": "command", "message": "cmd_vel", "vx": 0.052074154681304094, "vy": -0.4981772195266576, "vz": 0.019702545036406074}
+{"t": 118.648, "time": "2026-12-12T13:44:26.879", "kind": "command", "message": "cmd_vel", "vx": -0.4588188418194325, "vy": -0.38663325049906727, "vz": 0.019005959840945864}
+{"t": 119.046, "time": "2026-12-12T13:44:27.278", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 119.05, "time": "2026-12-12T13:44:27.281", "kind": "warning", "message": "Obstacle on path (map_block, LiDAR min 1.02 m): holding and replanning to WP#3", "state": "FOLLOWING_PATH"}
+{"t": 119.051, "time": "2026-12-12T13:44:27.283", "kind": "state", "message": "State FOLLOWING_PATH -> HOLDING", "state": "FOLLOWING_PATH", "to_state": "HOLDING"}
+{"t": 120.048, "time": "2026-12-12T13:44:28.279", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": -0.0, "vz": 0.005071790583409808}
+{"t": 120.05, "time": "2026-12-12T13:44:28.281", "kind": "state", "message": "State HOLDING -> REPLANNING", "state": "HOLDING", "to_state": "REPLANNING"}
+{"t": 120.413, "time": "2026-12-12T13:44:28.645", "kind": "replan", "message": "Re-planned (map_block) path to WP#3: 5 pts, 5471 expanded, 263.6 ms", "state": "REPLANNING", "waypoint": 3, "cause": "map_block", "start": [-6.169468458543852, 7.702981254931424], "goal": [-8.199999999695383, -0.5], "path": [[-6.168146987387869, 7.736057305175166], [-6.66814699483845, 7.836057306665282], [-7.568147008249495, 7.836057306665282], [-8.068147015700076, 7.136057296234469], [-8.199999999695383, -0.5]], "length_m": 9.907, "expanded_cells": 5471, "search_ms": 236.99, "planning_ms": 263.62, "cardinal_steps": 90, "diagonal_steps": 7, "turns": 3, "goal_snapped": false}
+{"t": 120.415, "time": "2026-12-12T13:44:28.647", "kind": "info", "message": "New path after map_block, resuming mission", "state": "REPLANNING"}
+{"t": 120.416, "time": "2026-12-12T13:44:28.648", "kind": "state", "message": "State REPLANNING -> FOLLOWING_PATH", "state": "REPLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 121.148, "time": "2026-12-12T13:44:29.379", "kind": "command", "message": "cmd_vel", "vx": -0.5318147364333432, "vy": -0.1662661598347908, "vz": 0.0008216585681473988}
+{"t": 122.148, "time": "2026-12-12T13:44:30.380", "kind": "command", "message": "cmd_vel", "vx": -0.2334084756365787, "vy": -0.07334035390665394, "vz": 0.015435447598434494}
+{"t": 123.248, "time": "2026-12-12T13:44:31.479", "kind": "command", "message": "cmd_vel", "vx": -0.5990843944231227, "vy": 0.033134398420378956, "vz": 0.009083732071949591}
+{"t": 124.252, "time": "2026-12-12T13:44:32.484", "kind": "command", "message": "cmd_vel", "vx": -0.5461047029941812, "vy": 0.05017322481545219, "vz": 0.009170395682976817}
+{"t": 125.349, "time": "2026-12-12T13:44:33.580", "kind": "command", "message": "cmd_vel", "vx": -0.3728844467911305, "vy": 0.47006083578753133, "vz": 0.0038971438633609527}
+{"t": 126.35, "time": "2026-12-12T13:44:34.581", "kind": "command", "message": "cmd_vel", "vx": -0.31861611030451537, "vy": 0.5084129957568166, "vz": 0.007046091588465764}
+{"t": 127.448, "time": "2026-12-12T13:44:35.679", "kind": "command", "message": "cmd_vel", "vx": -0.15572952768792692, "vy": 0.2022937777629122, "vz": 0.012242760722582525}
+{"t": 128.552, "time": "2026-12-12T13:44:36.784", "kind": "command", "message": "cmd_vel", "vx": -0.0024375999844813254, "vy": 0.5999950484014978, "vz": -5.383577523669914e-05}
+{"t": 129.653, "time": "2026-12-12T13:44:37.884", "kind": "command", "message": "cmd_vel", "vx": -0.0016363688051257924, "vy": 0.5999977685767952, "vz": 0.008653901837860368}
+{"t": 130.654, "time": "2026-12-12T13:44:38.886", "kind": "command", "message": "cmd_vel", "vx": -0.0012451144480220234, "vy": 0.5999987080736184, "vz": 0.007141920579907968}
+{"t": 131.757, "time": "2026-12-12T13:44:39.989", "kind": "command", "message": "cmd_vel", "vx": 0.000979085140075114, "vy": 0.5999992011597085, "vz": 0.0040488754582876044}
+{"t": 132.848, "time": "2026-12-12T13:44:41.080", "kind": "command", "message": "cmd_vel", "vx": 0.001960385988322967, "vy": 0.5999967973971, "vz": 0.0005124510254978176}
+{"t": 133.948, "time": "2026-12-12T13:44:42.179", "kind": "command", "message": "cmd_vel", "vx": 0.002247243191143722, "vy": 0.5999957915669407, "vz": 0.0007814968952285285}
+{"t": 134.948, "time": "2026-12-12T13:44:43.179", "kind": "command", "message": "cmd_vel", "vx": 0.0021567162028448632, "vy": 0.5999961238001629, "vz": -0.0005594675364323009}
+{"t": 135.948, "time": "2026-12-12T13:44:44.179", "kind": "command", "message": "cmd_vel", "vx": 0.0019596623958222066, "vy": 0.5999967997608774, "vz": 0.001061324367166705}
+{"t": 136.949, "time": "2026-12-12T13:44:45.180", "kind": "command", "message": "cmd_vel", "vx": 0.001851196706383223, "vy": 0.5999971442188321, "vz": -0.0005728918562725838}
+{"t": 138.051, "time": "2026-12-12T13:44:46.283", "kind": "command", "message": "cmd_vel", "vx": 0.0018163171375093932, "vy": 0.599997250820415, "vz": 0.0002337186342417752}
+{"t": 139.055, "time": "2026-12-12T13:44:47.286", "kind": "command", "message": "cmd_vel", "vx": 0.0020141666397307362, "vy": 0.599996619267765, "vz": 0.000494439134113378}
+{"t": 140.058, "time": "2026-12-12T13:44:48.290", "kind": "command", "message": "cmd_vel", "vx": 0.0020387600265449977, "vy": 0.5999965362046302, "vz": -0.0005593118520117457}
+{"t": 141.148, "time": "2026-12-12T13:44:49.379", "kind": "command", "message": "cmd_vel", "vx": 0.0011030875256819077, "vy": 0.599998985997402, "vz": 0.0011494691673156864}
+{"t": 142.157, "time": "2026-12-12T13:44:50.389", "kind": "command", "message": "cmd_vel", "vx": 0.00014156339557436746, "vy": 0.5999999832998373, "vz": -6.373422562866438e-05}
+{"t": 143.248, "time": "2026-12-12T13:44:51.480", "kind": "command", "message": "cmd_vel", "vx": -0.0008076547839573751, "vy": 0.599999456411212, "vz": 0.0006893384254508917}
+{"t": 144.351, "time": "2026-12-12T13:44:52.583", "kind": "command", "message": "cmd_vel", "vx": -0.001052878850610805, "vy": 0.5999990762043937, "vz": 0.00023798742914191707}
+{"t": 145.448, "time": "2026-12-12T13:44:53.679", "kind": "command", "message": "cmd_vel", "vx": 0.0002974769321090675, "vy": 0.5999999262562244, "vz": 0.0002185006081186103}
+{"t": 146.448, "time": "2026-12-12T13:44:54.680", "kind": "command", "message": "cmd_vel", "vx": 0.0048399727042801365, "vy": 0.5999804785692796, "vz": -0.00040347802582871853}
+{"t": 147.348, "time": "2026-12-12T13:44:55.579", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 147.35, "time": "2026-12-12T13:44:55.581", "kind": "waypoint", "message": "Reached WP#3 (-8.20, -0.50), error=0.172 m", "state": "FOLLOWING_PATH", "waypoint": 3, "target": [-8.199999999695383, -0.5], "actual": [-8.200474421675276, -0.3275551067057487], "error_m": 0.1724, "within_tolerance": true}
+{"t": 147.352, "time": "2026-12-12T13:44:55.583", "kind": "state", "message": "State FOLLOWING_PATH -> PLANNING", "state": "FOLLOWING_PATH", "to_state": "PLANNING"}
+{"t": 147.562, "time": "2026-12-12T13:44:55.794", "kind": "plan", "message": "Planned path to WP#4: 6 pts, 1816 expanded, 111.5 ms", "state": "PLANNING", "waypoint": 4, "cause": null, "start": [-8.199834913288388, -0.3677121336813684], "goal": [-5.849999999695382, 0.6], "path": [[-8.213365355424688, -0.4150036134498336], [-7.813365349464224, 7.584996505759456], [-7.413365343503759, 7.884996510229804], [-6.313365327112482, 7.884996510229804], [-5.8133653196619015, 7.1849964997989915], [-5.849999999695382, 0.6]], "length_m": 17.055, "expanded_cells": 1816, "search_ms": 74.58, "planning_ms": 111.48, "cardinal_steps": 156, "diagonal_steps": 12, "turns": 4, "goal_snapped": false}
+{"t": 147.564, "time": "2026-12-12T13:44:55.796", "kind": "state", "message": "State PLANNING -> FOLLOWING_PATH", "state": "PLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 148.348, "time": "2026-12-12T13:44:56.579", "kind": "command", "message": "cmd_vel", "vx": 0.022132118980715366, "vy": -0.599591668812554, "vz": 0.011042904060767711}
+{"t": 149.348, "time": "2026-12-12T13:44:57.579", "kind": "command", "message": "cmd_vel", "vx": 0.022343232704781536, "vy": -0.5995838389685799, "vz": 0.04209532339674613}
+{"t": 150.355, "time": "2026-12-12T13:44:58.586", "kind": "command", "message": "cmd_vel", "vx": 0.02255124609416803, "vy": -0.5995760513059208, "vz": 0.026179984772777054}
+{"t": 151.448, "time": "2026-12-12T13:44:59.680", "kind": "command", "message": "cmd_vel", "vx": 0.022499700474229917, "vy": -0.5995779878202417, "vz": 0.004221514004499482}
+{"t": 152.55, "time": "2026-12-12T13:45:00.781", "kind": "command", "message": "cmd_vel", "vx": 0.022370329882071625, "vy": -0.5995828285908187, "vz": 0.0020500705261751405}
+{"t": 153.55, "time": "2026-12-12T13:45:01.782", "kind": "command", "message": "cmd_vel", "vx": 0.022414450919493626, "vy": -0.5995811808170579, "vz": 0.0036867197377553397}
+{"t": 154.554, "time": "2026-12-12T13:45:02.786", "kind": "command", "message": "cmd_vel", "vx": 0.02225699093166901, "vy": -0.5995870465200758, "vz": 0.004154791499235877}
+{"t": 155.658, "time": "2026-12-12T13:45:03.889", "kind": "command", "message": "cmd_vel", "vx": 0.02224739903766533, "vy": -0.5995874024994678, "vz": 0.002041951297947442}
+{"t": 156.753, "time": "2026-12-12T13:45:04.984", "kind": "command", "message": "cmd_vel", "vx": 0.022044901204167668, "vy": -0.5995948818418136, "vz": -0.0004414891653267361}
+{"t": 157.76, "time": "2026-12-12T13:45:05.992", "kind": "command", "message": "cmd_vel", "vx": 0.02218888463422789, "vy": -0.5995895707887929, "vz": 0.0009122403697022108}
+{"t": 158.848, "time": "2026-12-12T13:45:07.079", "kind": "command", "message": "cmd_vel", "vx": 0.02249544693771858, "vy": -0.5995781474228962, "vz": -0.00045976670191603123}
+{"t": 159.848, "time": "2026-12-12T13:45:08.080", "kind": "command", "message": "cmd_vel", "vx": 0.02203484051968716, "vy": -0.5995952516517054, "vz": 0.0005180580884498909}
+{"t": 160.948, "time": "2026-12-12T13:45:09.179", "kind": "command", "message": "cmd_vel", "vx": 0.022443093908587553, "vy": -0.5995801093563814, "vz": 0.00018909291547704045}
+{"t": 162.048, "time": "2026-12-12T13:45:10.279", "kind": "command", "message": "cmd_vel", "vx": 0.022584139472868952, "vy": -0.599574813217058, "vz": 0.0003874534127394469}
+{"t": 163.062, "time": "2026-12-12T13:45:11.294", "kind": "command", "message": "cmd_vel", "vx": 0.02261287944361974, "vy": -0.5995737299809493, "vz": 8.498463259645207e-05}
+{"t": 164.148, "time": "2026-12-12T13:45:12.379", "kind": "command", "message": "cmd_vel", "vx": 0.022631108381689392, "vy": -0.599573042200378, "vz": -0.00025983818390091785}
+{"t": 165.248, "time": "2026-12-12T13:45:13.480", "kind": "command", "message": "cmd_vel", "vx": 0.02213722387460556, "vy": -0.5995914803590238, "vz": 9.820869685945867e-05}
+{"t": 166.348, "time": "2026-12-12T13:45:14.580", "kind": "command", "message": "cmd_vel", "vx": 0.022264701112976855, "vy": -0.5995867602643923, "vz": 0.0009074718611408628}
+{"t": 167.35, "time": "2026-12-12T13:45:15.581", "kind": "command", "message": "cmd_vel", "vx": 0.02002849586643854, "vy": -0.5996656229544327, "vz": 6.892101009015051e-07}
+{"t": 168.448, "time": "2026-12-12T13:45:16.679", "kind": "command", "message": "cmd_vel", "vx": 0.013267007189396895, "vy": -0.3468044679788107, "vz": 0.0009168943653309115}
+{"t": 169.449, "time": "2026-12-12T13:45:17.681", "kind": "command", "message": "cmd_vel", "vx": 0.4664500189687651, "vy": -0.341482395450141, "vz": -0.003853109167227409}
+{"t": 170.554, "time": "2026-12-12T13:45:18.786", "kind": "command", "message": "cmd_vel", "vx": 0.5991546756092837, "vy": -0.031838258362134365, "vz": 0.006790083976005868}
+{"t": 171.649, "time": "2026-12-12T13:45:19.880", "kind": "command", "message": "cmd_vel", "vx": 0.5995273185654475, "vy": 0.023811641978754648, "vz": 0.006322912680074211}
+{"t": 172.748, "time": "2026-12-12T13:45:20.980", "kind": "command", "message": "cmd_vel", "vx": 0.5996958534363465, "vy": 0.019101920616838203, "vz": 0.00891017874555331}
+{"t": 173.848, "time": "2026-12-12T13:45:22.080", "kind": "command", "message": "cmd_vel", "vx": 0.3898457881306992, "vy": 0.456092382612069, "vz": 0.001793859343963611}
+{"t": 174.849, "time": "2026-12-12T13:45:23.080", "kind": "command", "message": "cmd_vel", "vx": 0.3161995118690439, "vy": 0.5099194727540598, "vz": 0.0013629121326848904}
+{"t": 175.948, "time": "2026-12-12T13:45:24.179", "kind": "command", "message": "cmd_vel", "vx": 0.23705719165267986, "vy": 0.3718859988563193, "vz": 0.013574165199298528}
+{"t": 176.948, "time": "2026-12-12T13:45:25.180", "kind": "command", "message": "cmd_vel", "vx": -0.0016366026713828543, "vy": 0.5999977679389282, "vz": 0.0058546217888835635}
+{"t": 178.055, "time": "2026-12-12T13:45:26.287", "kind": "command", "message": "cmd_vel", "vx": -0.00790257648283257, "vy": 0.5999479554802507, "vz": 0.003426137088046488}
+{"t": 179.148, "time": "2026-12-12T13:45:27.379", "kind": "command", "message": "cmd_vel", "vx": -0.006145154337779132, "vy": 0.5999685300731737, "vz": 0.009413594206968946}
+{"t": 180.248, "time": "2026-12-12T13:45:28.479", "kind": "command", "message": "cmd_vel", "vx": -0.008202373433717934, "vy": 0.599943931605324, "vz": 0.004942321573936859}
+{"t": 181.348, "time": "2026-12-12T13:45:29.579", "kind": "command", "message": "cmd_vel", "vx": -0.009575541887093362, "vy": 0.5999235859653864, "vz": 0.0023479351077110525}
+{"t": 182.448, "time": "2026-12-12T13:45:30.679", "kind": "command", "message": "cmd_vel", "vx": -0.01003384822500182, "vy": 0.5999160957082228, "vz": -0.0005098809215484224}
+{"t": 183.555, "time": "2026-12-12T13:45:31.787", "kind": "command", "message": "cmd_vel", "vx": -0.009380025893632517, "vy": 0.5999266747813724, "vz": 0.0013206503436991924}
+{"t": 184.656, "time": "2026-12-12T13:45:32.887", "kind": "command", "message": "cmd_vel", "vx": -0.010944078458016825, "vy": 0.5999001809857243, "vz": -8.835173839170097e-05}
+{"t": 185.748, "time": "2026-12-12T13:45:33.979", "kind": "command", "message": "cmd_vel", "vx": -0.01155600744559233, "vy": 0.5998887052544976, "vz": 0.00045240358218787694}
+{"t": 186.848, "time": "2026-12-12T13:45:35.079", "kind": "command", "message": "cmd_vel", "vx": -0.012529703867613077, "vy": 0.5998691578344313, "vz": 0.00043476339979537927}
+{"t": 187.848, "time": "2026-12-12T13:45:36.079", "kind": "command", "message": "cmd_vel", "vx": -0.013005084874218902, "vy": 0.5998590399147239, "vz": -0.000288203481832916}
+{"t": 188.948, "time": "2026-12-12T13:45:37.179", "kind": "command", "message": "cmd_vel", "vx": -0.011857809383647755, "vy": 0.5998828155203489, "vz": -0.00025982613908954734}
+{"t": 190.052, "time": "2026-12-12T13:45:38.284", "kind": "command", "message": "cmd_vel", "vx": -0.003201714595193636, "vy": 0.5999914574588966, "vz": 0.0004076617210195366}
+{"t": 191.059, "time": "2026-12-12T13:45:39.291", "kind": "command", "message": "cmd_vel", "vx": -0.002270776458744625, "vy": 0.5999957029631748, "vz": 0.000475974777289423}
+{"t": 192.148, "time": "2026-12-12T13:45:40.379", "kind": "command", "message": "cmd_vel", "vx": -0.006483941429975098, "vy": 0.5999649643966992, "vz": -0.000495234142840495}
+{"t": 193.152, "time": "2026-12-12T13:45:41.383", "kind": "command", "message": "cmd_vel", "vx": -0.0031549647966976316, "vy": 0.4782538390323087, "vz": 0.0005215677352945037}
+{"t": 193.757, "time": "2026-12-12T13:45:41.989", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 193.759, "time": "2026-12-12T13:45:41.991", "kind": "waypoint", "message": "Reached WP#4 (-5.85, 0.60), error=0.169 m", "state": "FOLLOWING_PATH", "waypoint": 4, "target": [-5.849999999695382, 0.6], "actual": [-5.849683949584219, 0.7693348560637625], "error_m": 0.1693, "within_tolerance": true}
+{"t": 193.761, "time": "2026-12-12T13:45:41.992", "kind": "state", "message": "State FOLLOWING_PATH -> PLANNING", "state": "FOLLOWING_PATH", "to_state": "PLANNING"}
+{"t": 193.865, "time": "2026-12-12T13:45:42.096", "kind": "plan", "message": "Planned path to WP#5: 2 pts, 6 expanded, 14.6 ms", "state": "PLANNING", "waypoint": 5, "cause": null, "start": [-5.849757733979806, 0.729243853848421], "goal": [-5.299999999695382, 1.0], "path": [[-5.837025216269922, 0.7602117877414027], [-5.299999999695382, 1.0]], "length_m": 0.588, "expanded_cells": 6, "search_ms": 0.61, "planning_ms": 14.59, "cardinal_steps": 3, "diagonal_steps": 2, "turns": 0, "goal_snapped": false}
+{"t": 193.867, "time": "2026-12-12T13:45:42.098", "kind": "state", "message": "State PLANNING -> FOLLOWING_PATH", "state": "PLANNING", "to_state": "FOLLOWING_PATH"}
+{"t": 194.848, "time": "2026-12-12T13:45:43.079", "kind": "command", "message": "cmd_vel", "vx": 0.46476183129848003, "vy": -0.37946862870082293, "vz": 0.01055851829084844}
+{"t": 195.848, "time": "2026-12-12T13:45:44.080", "kind": "command", "message": "cmd_vel", "vx": 0.2778901389524209, "vy": -0.22425981726287306, "vz": 0.034242271434996856}
+{"t": 196.148, "time": "2026-12-12T13:45:44.379", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 196.15, "time": "2026-12-12T13:45:44.381", "kind": "waypoint", "message": "Reached WP#5 (-5.30, 1.00), error=0.171 m", "state": "FOLLOWING_PATH", "waypoint": 5, "target": [-5.299999999695382, 1.0], "actual": [-5.43728176031461, 0.8975497730354698], "error_m": 0.1713, "within_tolerance": true}
+{"t": 196.151, "time": "2026-12-12T13:45:44.383", "kind": "state", "message": "State FOLLOWING_PATH -> PLANNING", "state": "FOLLOWING_PATH", "to_state": "PLANNING"}
+{"t": 196.249, "time": "2026-12-12T13:45:44.480", "kind": "state", "message": "State PLANNING -> LANDING", "state": "PLANNING", "to_state": "LANDING"}
+{"t": 196.348, "time": "2026-12-12T13:45:44.579", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 196.348, "time": "2026-12-12T13:45:44.580", "kind": "command", "message": "service:land", "attempt": 1}
+{"t": 196.448, "time": "2026-12-12T13:45:44.679", "kind": "command", "message": "cmd_vel", "vx": 0.0, "vy": 0.0, "vz": 0.0}
+{"t": 196.449, "time": "2026-12-12T13:45:44.681", "kind": "info", "message": "LAND mode: accepted", "state": "LANDING"}
+{"t": 196.451, "time": "2026-12-12T13:45:44.682", "kind": "state", "message": "State LANDING -> WAITING_FOR_LANDING", "state": "LANDING", "to_state": "WAITING_FOR_LANDING"}
+{"t": 204.45, "time": "2026-12-12T13:45:52.682", "kind": "state", "message": "State WAITING_FOR_LANDING -> COMPLETED", "state": "WAITING_FOR_LANDING", "to_state": "COMPLETED"}
+{"t": 204.451, "time": "2026-12-12T13:45:52.683", "kind": "result", "message": "Mission completed successfully. Metrics saved: /home/dev/uav_course_project/results/experiment_T5_margin_0.70_20261212_134228.csv", "state": "COMPLETED", "scenario": "T5", "planner": "weighted_astar", "heuristic_weight": 1.5, "neighbors": 8, "safety_margin_m": 0.7, "clearance_buffer_m": 0.0, "max_speed_mps": 0.6, "goal_tolerance_m": 0.2, "smoothing_mode": "until_converged", "waypoints": "(5.14;-0.16) (5.84;2.16) (8.2;0.5) (5.85;-0.6) (5.3;-1)", "planned_length_m": 53.537, "actual_distance_m": 59.477, "plans_count": 21, "avg_planning_time_ms": 216.434, "max_planning_time_ms": 391.04, "expanded_cells": 92090, "replans_count": 16, "replans_map_block": 15, "replans_lidar_stop": 1, "cardinal_steps": 415, "diagonal_steps": 94, "turns_count": 12, "mission_duration_sec": 201.0, "min_lidar_distance_m": 0.703, "waypoints_reached": 5, "avg_waypoint_error_m": 0.172, "max_waypoint_error_m": 0.1872, "wp1_error_m": 0.1596, "wp2_error_m": 0.1872, "wp3_error_m": 0.1724, "wp4_error_m": 0.1693, "wp5_error_m": 0.1713, "success": "Так", "failure_reason": ""}

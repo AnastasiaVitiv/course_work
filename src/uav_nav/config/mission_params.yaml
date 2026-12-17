@@ -1,0 +1,52 @@
+mission_node:
+  ros__parameters:
+    waypoints_flat: [5.14, -0.16, 5.84, 2.16, 8.2, 0.5, 5.85, -0.60, 5.3, -1.0]
+    sign_x: -1.0
+    sign_y: -1.0
+
+    takeoff_altitude: 1.5
+    takeoff_alt_tolerance: 0.25
+
+    heuristic_weight: 1.5
+    allow_diagonal: true
+    unknown_cell_cost: 2.5
+    nearest_free_radius_m: 2.5
+    map_pad_m: 3.0
+
+    safety_margin: 0.7
+    max_speed: 0.6
+    goal_tolerance: 0.20
+    smoothing_mode: "until_converged"
+    turn_threshold_deg: 10.0
+
+    control_rate_hz: 10.0
+    kp: 1.2
+    min_speed: 0.12
+    altitude_gain: 0.8
+    max_vertical_speed: 0.3
+
+    repulsion_zone_m: 0.03
+    wall_backoff_speed: 0.25
+    emergency_stop_distance: 0.52
+    stop_sector_half_angle_deg: 30.0
+    replan_cooldown_sec: 2.5
+    hold_time_sec: 1.0
+    lidar_lookahead_m: 3.0
+
+    ready_timeout_sec: 120.0
+    data_timeout_sec: 1.0
+    map_timeout_sec: 5.0
+    service_max_retries: 10
+    service_timeout_sec: 5.0
+    service_retry_interval_sec: 3.0
+    takeoff_timeout_sec: 120.0
+    landing_timeout_sec: 120.0
+    plan_retry_sec: 0.5
+    plan_timeout_sec: 30.0
+    replan_timeout_sec: 30.0
+    segment_timeout_sec: 600.0
+    mission_timeout_sec: 2400.0
+
+    results_dir: "results"
+    scenario: "T2"
+    command_log_period_sec: 1.0

@@ -1,0 +1,7 @@
+[run]
+source = uav_nav
+data_file = build/.coverage
+
+[report]
+show_missing = true
+skip_empty = true
