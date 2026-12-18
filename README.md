@@ -46,6 +46,10 @@ results/                  результати експериментів (CSV �
 ## Збірка
 
 ```bash
+mkdir -p ~/demo
+cd ~/demo
+git clone https://github.com/AnastasiaVitiv/course_work.git
+cd course_work
 source /opt/ros/humble/setup.bash
 source ~/ardu_ws/install/setup.bash
 colcon build --packages-select uav_nav
@@ -61,6 +65,11 @@ scripts/start_sim.sh
 ```
 
 Термінал 2, сценарії:
+```bash
+cd ~/demo/course_work
+export KEEP_SIM=1
+export MISSION_ARGS="data_timeout_sec:=5.0 map_timeout_sec:=30.0 takeoff_timeout_sec:=600.0"
+```
 
 T1 Перевірка тем, сервісів і TF: scripts/t1_system_check.sh
 T2 Маршрут без перешкод: scripts/t2_route.sh 0.7
